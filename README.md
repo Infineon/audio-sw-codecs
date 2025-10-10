@@ -37,7 +37,7 @@ Audio software codec middleware enables encoding and decoding for audio compress
     OPUS, LC3, MP3, and AAC codecs require an additional technology pack.
     Please contact Infineon for licensing and integration details.
     -->
-    ***Codecs marked with an * require an additional technology pack. Please contact Infineon for more details.***
+    ***Codecs marked with an * require an additional technology pack. Please use [ModusToolbox&trade; Setup](https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup) to install the [ModusToolbox&trade; Audio SW Codecs Tech Pack](https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxpackaudioswcodecs).***
 - Supports single or multiple instances to allow more than one encoding/decoding to run at runtime.
 
 ## Supported platforms
@@ -106,7 +106,7 @@ Based on the enabled components this header file will include other codec specif
 
 - [Audio SW codecs RELEASE.md](./RELEASE.md)
 
-- [Audio SW codecs API documentation](https://infineon.github.io/audio-sw-codecs/docs/api_reference_manual/html/index.html)
+- [Audio SW codecs API documentation](https://infineon.github.io/audio-sw-codecs/api_reference_manual/html/index.html)
 
 - [Connectivity utilities API documentation - for cy-log details](https://infineon.github.io/connectivity-utilities/api_reference_manual/html/group__logging__utils.html)
 
