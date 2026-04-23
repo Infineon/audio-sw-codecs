@@ -5,6 +5,9 @@ Refer to the [README.md](./README.md) for a complete description of the Audio so
 
 ## Change log
 
+### v1.0.3
+* Documentation improvements
+
 ### v1.0.2
 * Documentation improvements
 
