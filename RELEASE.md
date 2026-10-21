@@ -5,6 +5,10 @@ Refer to the [README.md](./README.md) for a complete description of the Audio so
 
 ## Change log
 
+### v1.0.4
+* Documentation updates to make documentation AI-friendly, minor fixes for the assets to make them Hobsification-compatible and minor code update.
+* Rebuild the LLVM libraries with version 22.1.0 and removed the llvm softfp (Toolchain removed support)
+
 ### v1.0.3
 * Documentation improvements
 

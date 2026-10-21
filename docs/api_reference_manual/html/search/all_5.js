@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['heaac_0',['heaac',['../unioncy__audio__sw__codec__specific__decode__config__t.html#af2c70da9e23ca837fbe0d7dd2e49cf8e',1,'cy_audio_sw_codec_specific_decode_config_t']]]
+  ['decoder_20app_20example_0',['Code Snippet 2: Decoder app example',['../index.html#snip2',1,'']]]
 ];

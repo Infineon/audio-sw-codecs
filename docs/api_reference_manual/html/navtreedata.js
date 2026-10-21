@@ -25,14 +25,13 @@
 var NAVTREE =
 [
   [ "Audio Software Codecs", "index.html", [
-    [ "Overview", "index.html", null ],
-    [ "API Reference", "modules.html", "modules" ]
+    [ "Overview", "index.html", null ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"group__audio__sw__codecs__results.html"
+"index.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

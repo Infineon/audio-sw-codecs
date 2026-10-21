@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['empty_0',['Empty',['../unioncy__audio__sw__codec__specific__decode__config__t.html#a5f9b0726bfee8248984f32e5f4f9e504',1,'cy_audio_sw_codec_specific_decode_config_t::Empty()'],['../unioncy__audio__sw__codec__specific__encode__config__t.html#acbe139c16f983af4d63f7aa2d619cd96',1,'cy_audio_sw_codec_specific_encode_config_t::Empty()'],['../unioncy__audio__sw__codec__decode__stream__info__t.html#a5d76415130ac4ac64fda11fcf9f151dd',1,'cy_audio_sw_codec_decode_stream_info_t::Empty()']]],
-  ['enumerated_20types_1',['Enumerated types',['../group__group__audio__sw__codec__enums.html',1,'']]]
+  ['bitrate_0',['bitrate',['../structcy__audio__sw__codec__encode__config__t.html#af8aeaad244c4756a06c564f16e1a868a',1,'cy_audio_sw_codec_encode_config_t']]],
+  ['bitwidth_1',['bitwidth',['../structcy__audio__sw__codec__stream__info__t.html#a6380fe3470e74264c2c9f001dedfca7d',1,'cy_audio_sw_codec_stream_info_t::bitwidth'],['../structcy__audio__sw__codec__encode__config__t.html#a7ef6aa0383e489237a57462077e4f628',1,'cy_audio_sw_codec_encode_config_t::bitwidth'],['../structcy__audio__sw__codec__decode__config__t.html#a24640c666066dbe3828a6bacedbda8ae',1,'cy_audio_sw_codec_decode_config_t::bitwidth']]]
 ];
